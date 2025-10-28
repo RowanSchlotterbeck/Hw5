@@ -1,11 +1,11 @@
 #include <stdio.h>
 
 int main() {
-    printf("int: %zu bytes\n", sizeof(int));
-    printf("float: %zu bytes\n", sizeof(float));
-    printf("double: %zu bytes\n", sizeof(double));
-    printf("char: %zu bytes\n", sizeof(char));
+    int a = 5, b = 2;
+    float result = (float)a / b;
+
+    printf("3 decimals: %.3f\n", result);
+    printf("Percentage: %.2f%%\n", result * 100);
 
     return 0;
 }
-

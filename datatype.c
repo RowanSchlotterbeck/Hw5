@@ -1,12 +1,10 @@
 #include <stdio.h>
 
 int main() {
-    float pi = 3.14159265;
-
-    printf("1 decimal: %.1f\n", pi);
-    printf("2 decimals: %.2f\n", pi);
-    printf("4 decimals: %.4f\n", pi);
-    printf("6 decimals: %.6f\n", pi);
+    printf("int: %zu bytes\n", sizeof(int));
+    printf("float: %zu bytes\n", sizeof(float));
+    printf("double: %zu bytes\n", sizeof(double));
+    printf("char: %zu bytes\n", sizeof(char));
 
     return 0;
 }

@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main() {
-	float sciFloat = 1.23e2;
-	double sciDouble = 4.56e-3;
+    float pi = 3.14159265;
 
-	printf("Float: %e\n", sciFloat);
-	printf("Double: %e\n", sciDouble);
+    printf("1 decimal: %.1f\n", pi);
+    printf("2 decimals: %.2f\n", pi);
+    printf("4 decimals: %.4f\n", pi);
+    printf("6 decimals: %.6f\n", pi);
 
-	return 0;
+    return 0;
 }
-
 
